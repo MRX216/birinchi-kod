@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Userlar ro'yxati</title>
+</head>
+<body>
+  <div id="users"></div>
+
+  <script src="./app.js">
+    const users = [
+      {
+        ism: "Ali",
+        familiya: "Karimov",
+        yosh: 25,
+      },
+      {
+        ism: "Dilnoza",
+        familiya: "Yusupova",
+        yosh: 22,
+      },
+      {
+        ism: "Jasur",
+        familiya: "Rustamov",
+        yosh: 28,
+      }
+    ];
+
+    const container = document.getElementById("users");
+
+    container.innerHTML = users.map(user => `
+      <div style="border:1px solid #ccc; padding:10px; margin:10px; width:200px; text-align:center;">
+        <img src="${user.rasm}" width="100" style="border-radius:50%">
+        <h3>${user.ism} ${user.familiya}</h3>
+        <p>Yoshi: ${user.yosh}</p>
+      </div>
+    `).join('');
+  </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    border: 1px solid red;
+    width: 800px;
+    height: 300px;
+    padding: 10px;
+}
+
+.content{
+   display: flex;
+   gap: 5px;
+} 
+
+.card1{
+    border: 1px solid #333;
+    width: 100px;
+    height: 90px;
+}
+
+.card2{
+    border: 1px solid black;
+    width: 100px;
+    height: 90px;
+    display: flex;
+}
+
+.card3{
+    border: 1px solid #333;
+    width: 180px;
+    height: 195px;
+}
+
+.card4{
+    border: 1px solid black;
+    width: 104px;
+}
+

@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+body {
+    background: linear-gradient(rgb(104, 12, 132), rgb(36, 6, 169));
+    height: 100vh;
+}
+.box {
+    background-color: white;
+    padding: 24px;
+    width: 400px;
+    margin: 0 auto;
+    margin-top: 100px;
+    border-radius: 10px;
+}
+.navigate{
+    border: 1px solid #333;
+    border-radius: 30px;
+}
+.navigate p{
+    display: inline-block;
+    padding: 14px;
+    width: 30%;
+    text-align: center;
+    border-radius: 30px;
+    transition: 0.5s;
+}
+.navigate p:hover{
+    background: linear-gradient( 90deg,rgb(104, 12, 132), rgb(36, 6, 169));
+    color: white;
+    cursor: pointer;
+}
+.navigate .orta{
+    margin: 0px 13px;
+}
+.title{
+    text-align: center;
+    margin-top: 26px;
+}
+.title span{
+    font-size: 48px;
+    font-weight: bold;
+}
+.professional{
+    /* margin: 100%; */
+    margin: 20px 0px;
+    margin-top: 20px;
+    text-align: center;
+}
+.desc{
+    margin-top: 14px;
+    font-size: 18px;
+}
+.desc i{
+    color: aqua;
+}
+button{
+    width: 100%;
+    margin-top: 20px;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+    border: none;
+    background: linear-gradient(90deg, rgb(12, 12, 116), rgb(91, 23, 194));
+    cursor: pointer;
+    transition: 0.5s;
+}
+button:hover{
+    background: linear-gradient(90deg, rgb(91, 23, 194), rgb(12, 12, 116));
+}
+

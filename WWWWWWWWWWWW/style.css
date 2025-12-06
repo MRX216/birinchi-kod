@@ -1,0 +1,265 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+nav{
+    position: fixed;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    padding:20px 100px;
+    text-decoration: none;
+    background-color: #F9F9FB;
+}
+
+nav p{
+    font-size: 20px;
+}
+
+.box1{
+    display: flex;
+    gap: 40px;
+}
+
+.box1:hover{
+    color: brown;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+}
+
+/* ----------------------------------------------------------------------------------------------------------- */
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    gap: 40px;
+    background-color: #F9F9FB;
+    padding-top: 70px;
+}
+
+.card1 p{
+    color: rgb(181, 181, 181);
+}
+
+.card1 button{
+    padding: 10px;
+    border-radius: 20px;
+    background-color: brown;
+    color: white;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+.card1 button:hover{
+    background-color: black;
+    cursor: pointer;
+}
+
+/* -------------------------------------------------------------------------------------------------------- */
+
+.container1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30vh;
+}
+
+.box p{
+    color: rgb(181, 181, 181);
+}
+
+/* ------------------------------------------------------------------------------------------------------------- */
+
+.container2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    gap: 100px;
+}
+
+.box2{
+    text-align: end;
+}
+
+.box2 p{
+    margin-top: 10px;
+    color: rgb(181, 181, 181);
+}
+
+.box2 button{
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    width: 100px;
+    background-color: brown;
+    color: white;
+    border: none;
+    transition: 0.2s;
+}
+
+.box2 button:hover{
+    background-color: black;
+    cursor: pointer;
+}
+
+/* ---------------------------------------------------------------------------------------------------------- */
+
+.container3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    gap: 100px;
+}
+
+.box5 p{
+    margin-top: 10px;
+}
+
+.box5 button{
+    margin-top: 20px;
+    width: 100px;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: brown;
+    color: white;
+    border: none;
+    transition: 0.2s;
+}
+
+.box5 button:hover{
+    background-color: black;
+    cursor: pointer;
+}
+
+/* ------------------------------------------------------------------------------------------------------------ */
+
+.container4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #F8F9FA;
+    gap: 100px;
+}
+
+.box7 p{
+    margin-top: 20px;
+    line-height: 30px;
+    color: rgb(181, 181, 181);
+}
+
+.box7 p a{
+    color: red;
+    transition: 0.5s;
+}
+
+.box7 p a:hover{
+    color: #333;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* -------------------------------------------------------------------------------------------------------------- */
+
+.container5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30vh;
+    text-align: center;
+}
+
+.card3 p{
+    margin-top: 15px;
+    color: gray;
+    line-height: 20px;
+}
+
+.card4{
+    width: 350px;
+    height: 500px;
+    background-color: brown;
+    padding: 30px;
+}
+
+.content{
+    text-align: center;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.us{
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    color: white;
+}
+.card4 p {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+.card4 button{
+    padding:10px 30px;
+    border: none;
+    border-radius: 30px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.container6{
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.ghjkl{
+    background-color: #343A40;
+}
+
+.container7{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30vh;
+}
+
+.card5 p{
+    margin-top: 10px;
+    color: gray;
+}
+
+.box11 p{
+    margin-top: 10px;
+    color: gray;
+}
+
+.box11 h3 a{
+    color: black;
+    margin-top: 15px;
+}
+
+.box12{
+    display: flex;
+    justify-content: center;
+    gap: 100px; 
+}
+
+.box11{
+    margin-top: 150px;
+}

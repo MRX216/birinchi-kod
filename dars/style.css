@@ -1,0 +1,47 @@
+  *{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+  }
+
+  body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .container{
+    border-radius: 10xp 10px 0 0;
+    overflow: hidden;
+    border-bottom: 2px solid #008777;
+  }
+
+  table{
+    width: 600px;
+    border-collapse: collapse;
+  }
+
+.table-header{
+    background-color: #008777;
+    color: white;
+}
+
+table th{
+    color: white;
+    border: none;
+    padding: 12px;
+    text-align: left;
+}
+
+table
+td{
+    border: none;
+    padding: 12px;
+    color: #333;
+}
+
+table tr{
+    border-top: 1px solid #9f5e5e;
+}

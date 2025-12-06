@@ -1,0 +1,37 @@
+body{
+    background-color: black;
+}
+input{
+    outline: none;
+    border: none;
+    margin: 100px;
+    width: 300px;
+    padding: 10px;
+}
+button{
+    padding: 20px 60px;
+    border: none;
+    background: linear-gradient(90deg,red,blue);
+    font-size: 20px;
+    color: white;
+    border-radius: 15px 0 15px 0;
+    transition: 1s;
+}
+button:hover{
+    background: linear-gradient(90deg, green, orange);
+    border-radius: 15px 15px;
+}
+.card{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    margin: 0 auto;
+    transition: 1s;
+}
+.card:hover{
+    box-shadow:  0px 0px white, 0px 0px 30px white, 0px 0px 60px white;
+    background-color: white;
+}
+input{
+    border-radius: 30px;
+}

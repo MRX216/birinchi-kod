@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-auto-rows: 200px;
+    gap: 50px;
+}
+
+.card{
+    border: 2px solid #333;
+}
+
+.box{
+    padding: 15px;
+    color: rgb(171, 171, 171);
+    font-size: 10px;
+    text-align: center;
+}
+
+.mm{
+    color: black;
+    font-size: 18px;
+}
+
+p{
+    padding: 10px;
+}
+i{
+    font-size: 18px;
+}

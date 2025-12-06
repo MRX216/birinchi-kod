@@ -1,0 +1,21 @@
+.box{
+    color: red;
+    text-align: center;
+}
+.box1{
+color: red;
+background-color: rgb(100, 24, 43);
+}
+.box2{
+    background-color: orange;
+    padding: 10px;
+    width: 400px;
+    height: 200px;
+}
+.card{
+    height: 160px;
+    padding: 20px;
+    width: 600px;
+    background-color: rgba(10, 10, 197,0.6);
+    backdrop-filter: blur(8px);
+}

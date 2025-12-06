@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.container {
+    background-color: rgb(62, 61, 61);
+    padding: 40px 10px;
+    border: 1px solid black;
+    width: 400px;
+    height: 700px;
+    border-radius: 30px;
+}
+
+nav{
+    display: flex;
+    gap: 250px;
+}
+
+.card{
+    margin-top: 20px;
+    color: #333;
+}
+
+.box{
+    margin-top: 40px;
+    height: 200px;
+    border-radius: 20px;
+    background-color: #3F4055;
+    padding: 10px 10px;
+}
+
+.box1 p{
+     margin-top: 10px;
+}
+
+.box2{
+    display: flex;
+}
+
+.big{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-left: 40px;
+}
+
+
+.card1 p{
+    margin-top: 10px;
+}
+
+.card1{
+    padding-top: 10px;
+    padding-left: 10px;
+}
+
+.box3{
+    display: flex;
+    gap: 20px;
+}
+
+.card2 p{
+    margin-top: 10px;
+}
+
+.card2{
+    text-align: center;
+    padding-top: 10px;
+}
+
+.card3 p{
+    margin-top: 10px;
+}
+
+.card3{
+    text-align: center;
+    padding-top: 10px;
+}
+
+.card4 p{
+    margin-top: 10px;
+}
+
+.card4{
+    text-align: center;
+    padding-top: 10px;
+}

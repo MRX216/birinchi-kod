@@ -1,0 +1,87 @@
+body{
+    background-color: rgb(238, 3, 3);
+}
+.color{
+   color: white;
+   text-align: center;   
+}
+.box{
+  
+    padding: 10px;
+    display: flex;
+    gap: 30px;
+    height: 100vh;
+ 
+    /* justify-content: end; */
+/* justify-content: space-around; */
+/* justify-content: space-between; */
+justify-content: end;
+justify-content: center;
+flex-wrap: wrap;
+}
+.card{
+    background-color: aqua;
+    padding: 20px;
+    width: 150px;
+    min-height: 10  0px;
+    border-radius: 30px;
+    transition: 0.5s;
+}
+.card:hover{
+    box-shadow:  0px 0px white, 0px 0px 10px white, 0px 0px 10px white;    
+
+}
+.container{
+    min-height: 500px;
+   
+}
+.card2{
+    background-color: aqua;
+    height: 150px;
+    width: 200px;
+    display: flex;
+}
+.card1{
+    background-color: aqua;
+    height: 150px;
+    width: 200px;
+    display: flex;
+}
+.card3{
+     background-color: aqua;
+    height: 150px;
+    width: 200px;
+    border-radius: 5px;
+}
+.card4{
+     background-color: aqua;
+    height: 150px;
+    width: 200px;
+    display: flex;
+}
+button{
+    width: 100px;
+    padding: 10px;
+       margin: 0 auto;
+    color:white;
+    background-color: black;
+    border: none;
+    border-radius: 5px;
+    display: block;
+    transition: 0.5s;
+}
+   button:hover{
+    color: red;
+    background-color: aqua;
+    cursor: pointer;
+}
+input{
+    width: 30%;
+    height: 30px;
+    display: flex;
+    border: none;
+    border-radius: 1px solid #333;
+    background-color: #333;
+    border-radius: 30px;
+}
+

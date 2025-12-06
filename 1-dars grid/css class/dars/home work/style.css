@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 20px;
+    background-color:  rgb(40, 38, 38);
+}
+.container{
+    display: flex;
+    gap: 30px;
+    border: 2px solid #333;
+    padding: 20px; 
+    border-radius: 10px;
+    background-color: rgb(40, 38, 38);
+    box-shadow: 6px 6px 6px black;
+}
+
+.container input{
+    padding: 5px;
+    background-color: rgb(40, 38, 38);
+    border: 1px solid gray;
+    border-radius: 3px;
+}
+.container button{
+    width: 100px;
+    border-radius: 5px;
+    color: white;
+    border: 1px solid white;
+    background-color: rgb(40, 38, 38);
+    cursor: pointer;
+}
+.container button:active{
+  background-color: white;
+  color: #333;
+}
+.box1{
+    color: white;
+    border: 1px solid red;
+    height: 130px;
+    width: 450px  ;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 10px;
+      background-color: rgb(40, 38, 38);
+    box-shadow: 6px 6px 6px black;
+    border: 1px solid black;    
+}
+
+.box2{
+    color: white;
+    border: 1px solid red;
+    height: 130px;
+    width: 450px  ;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 10px;
+      background-color: rgb(40, 38, 38);
+    box-shadow: 6px 6px 6px black;
+    border: 1px solid black;    
+}
+
+.box3{
+    color: white;
+    border: 1px solid red;
+    height: 130px;
+    width: 450px  ;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 10px;
+      background-color: rgb(40, 38, 38);
+    box-shadow: 6px 6px 6px black;
+    border: 1px solid black;    
+}
+
+.box4{
+    color: white;
+    border: 1px solid red;
+    height: 130px;
+    width: 450px;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 10px;
+      background-color: rgb(40, 38, 38);
+    box-shadow: 6px 6px 6px black;
+    border: 1px solid black;    
+}
+.card{ 
+  display: flex; 
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
